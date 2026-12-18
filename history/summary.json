@@ -1,64 +1,22 @@
 [
   {
-    "name": "GASdf API",
-    "url": "https://asdfasdfa.tech/health",
-    "icon": "https://icons.duckduckgo.com/ip3/asdfasdfa.tech.ico",
-    "slug": "ga-sdf-api",
+    "name": "GASdf Relay",
+    "url": "https://relay.talaria.build/health",
+    "icon": "https://icons.duckduckgo.com/ip3/relay.talaria.build.ico",
+    "slug": "ga-sdf-relay",
     "status": "down",
-    "uptime": "99.28%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.28%",
-    "time": 426,
-    "timeDay": 0,
-    "timeWeek": 0,
-    "timeMonth": 394,
-    "timeYear": 426,
+    "uptime": "86.98%",
+    "uptimeDay": "86.98%",
+    "uptimeWeek": "86.98%",
+    "uptimeMonth": "86.98%",
+    "uptimeYear": "86.98%",
+    "time": 3438,
+    "timeDay": 3438,
+    "timeWeek": 3438,
+    "timeMonth": 3438,
+    "timeYear": 3438,
     "dailyMinutesDown": {
-      "2026-01-06": 12,
-      "2026-01-04": 345,
-      "2026-01-03": 7
-    }
-  },
-  {
-    "name": "GASdf Status",
-    "url": "https://asdfasdfa.tech/status",
-    "icon": "https://icons.duckduckgo.com/ip3/asdfasdfa.tech.ico",
-    "slug": "ga-sdf-status",
-    "status": "down",
-    "uptime": "99.40%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.40%",
-    "time": 136,
-    "timeDay": 0,
-    "timeWeek": 0,
-    "timeMonth": 132,
-    "timeYear": 136,
-    "dailyMinutesDown": {
-      "2026-01-04": 304
-    }
-  },
-  {
-    "name": "HolDex API",
-    "url": "https://asdev-backend.onrender.com/api/tokens",
-    "icon": "https://icons.duckduckgo.com/ip3/asdev-backend.onrender.com.ico",
-    "slug": "hol-dex-api",
-    "status": "down",
-    "uptime": "99.90%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.90%",
-    "time": 199,
-    "timeDay": 207,
-    "timeWeek": 198,
-    "timeMonth": 193,
-    "timeYear": 199,
-    "dailyMinutesDown": {
-      "2026-01-03": 50
+      "2026-12-18": 0
     }
   }
 ]
