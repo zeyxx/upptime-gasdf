@@ -2,18 +2,8 @@ owner: zeyxx
 repo: upptime-gasdf
 
 sites:
-  - name: GASdf API
-    url: https://asdfasdfa.tech/health
-    expectedStatusCodes:
-      - 200
-
-  - name: GASdf Status
-    url: https://asdfasdfa.tech/status
-    expectedStatusCodes:
-      - 200
-
-  - name: HolDex API
-    url: https://asdev-backend.onrender.com/api/tokens
+  - name: GASdf Relay
+    url: https://relay.talaria.build/health
     expectedStatusCodes:
       - 200
 
