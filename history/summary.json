@@ -4,19 +4,19 @@
     "url": "https://relay.talaria.build/health",
     "icon": "https://icons.duckduckgo.com/ip3/relay.talaria.build.ico",
     "slug": "ga-sdf-relay",
-    "status": "down",
-    "uptime": "86.98%",
-    "uptimeDay": "86.98%",
-    "uptimeWeek": "86.98%",
-    "uptimeMonth": "86.98%",
-    "uptimeYear": "86.98%",
-    "time": 3438,
-    "timeDay": 3438,
-    "timeWeek": 3438,
-    "timeMonth": 3438,
-    "timeYear": 3438,
+    "status": "up",
+    "uptime": "1.56%",
+    "uptimeDay": "1.56%",
+    "uptimeWeek": "1.56%",
+    "uptimeMonth": "1.56%",
+    "uptimeYear": "1.56%",
+    "time": 1862,
+    "timeDay": 1862,
+    "timeWeek": 1862,
+    "timeMonth": 1862,
+    "timeYear": 1862,
     "dailyMinutesDown": {
-      "2026-12-18": 0
+      "2026-12-18": 24
     }
   }
 ]
